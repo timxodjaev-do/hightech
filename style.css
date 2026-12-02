@@ -52,12 +52,7 @@ section.alt .card{background:#050a1c}
 .card p{color:var(--mute);font-size:15.5px}
 .gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
 .gallery .photo{aspect-ratio:auto;min-height:260px;cursor:zoom-in}
-.gallery .photo:nth-child(1){grid-column:span 4}
-.gallery .photo:nth-child(2){grid-column:span 2}
-.gallery .photo:nth-child(3){grid-column:span 2}
-.gallery .photo:nth-child(4){grid-column:span 2}
-.gallery .photo:nth-child(5){grid-column:span 2}
-.gallery .photo:nth-child(6){grid-column:span 6;min-height:340px}
+.gallery .photo:nth-child(1){grid-column:span 4}.gallery .photo:nth-child(2){grid-column:span 2}.gallery .photo:nth-child(3),.gallery .photo:nth-child(4){grid-column:span 3}
 .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:50;padding:30px;cursor:zoom-out}
 .lightbox.open{display:flex}
 .lightbox .photo{width:min(1100px,100%);aspect-ratio:16/10}
